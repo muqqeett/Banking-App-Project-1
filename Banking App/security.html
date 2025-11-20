@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banking App</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Lexend"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    
+      <!-- Navbar -->
+<nav class="navbar navbar-expand-lg rounded-pill br-gray mt-3 container px-4 py-3 bg-light-gray">
+  <a class="navbar-brand" href="#">
+    <img src="assets/BankApp_Logo.svg" alt="Bank Logo" class="bank-logo" style="height:40px;">
+  </a>
+
+  <!-- Hamburger toggle button -->
+  <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon bg-white rounded-2"></span>
+  </button>
+
+  <!-- Collapsible menu -->
+  <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend bg-solid-gray rounded-pill px-3" href="home.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend" href="careers.html">Careers</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend" href="about.html">About</a>
+      </li>
+      <li class="nav-item bg-solid-gray rounded-pill px-1">
+        <a class="nav-link text-white font-lexend" href="security.html">Security</a>
+      </li>
+    </ul>
+
+    <div class="d-flex gap-3 align-items-center">
+      <a href="signup.html" class="text-white font-lexend text-decoration-none">Sign Up</a>
+      <a href="login.html" class="bg-green rounded-pill text-black py-2 px-3 font-lexend text-decoration-none">Login</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="container mt-5">
+  <div class="row align-items-center bg-light-gray rounded-4 py-5 px-4 px-md-5"
+       style="background-image: url('assets/Abstract DesignCareersRight.svg'); background-position: right; background-repeat: no-repeat;">
+    
+    <!-- Left Content -->
+    <div class="col-lg-7 text-center text-lg-start mt-4 mt-lg-0">
+      <h1 class="font-lexend text-white fs-48 fs-md-3 fs-lg-1">
+        Your Security is Our <br class="d-none d-md-block" /><span class="text-green">Top Priority</span>
+      </h1>
+      <p class="text-white-gray fs-15 font-lexend mt-5">
+        At YourBank, we understand the importance of keeping your financial <br class="d-none d-md-block "/>information secure.
+        We employ robust security measures and advanced <br class="d-none d-md-block" />technologies to protect your personal
+        and financial data. Rest assured that <br class="d-none d-md-block" />when you bank with us, your security is our utmost priority.
+      </p>
+    </div>
+
+    <!-- Right Image -->
+    <div class="col-lg-5 text-center mb-4 mb-lg-0">
+      <img src="assets/security.svg" alt="Security" class="img-fluid w-100" style="max-width: 500px;">
+    </div>
+  </div>
+</div>
+
+<!-- Protect Section -->
+<div class="container mt-5">
+  <h2 class="font-lexend fw-bold text-white mb-4">How We <span class="text-green">Protect You</span></h2>
+  <p class="text-white-gray fs-15 font-lexend">
+    At YourBank, we prioritize the security and confidentiality of your financial information. Our state-of-the-art encryption technology and stringent data
+    <br class="d-none d-md-block" /> protection measures ensure your assets and transactions are safeguarded at all times
+  </p>
+</div>
+<div class="container mt-5 mb-5">
+  <div class="row g-4 g-md-6">
+    <div class="col-12 col-md-6 mt-4 mt-md-5">
+      <div class="bg-light-gray p-4 rounded-4 position-relative" style="background-image: url(assets/DotsBackground.svg); background-position: top; background-repeat: no-repeat;">
+        <div class="d-flex align-items-center gap-3 gap-md-4">
+          <img src="assets/Secure Online Banking Platform Logo.svg" alt="Secure Online Banking Platform" class="flex-shrink-0" style="width: 100px; height: 100px;" />
+          <h5 class="font-lexend text-white mb-3 fw-normal fs-18">Secure Online Banking Platform</h5>
+        </div>
+        <p class="text-white-gray fs-14 fs-md-15 mt-3 mt-md-4 font-lexend ">
+          Our online banking platform is built with multiple layers of security to
+          <br class="d-none d-md-block" /> safeguard your information. We utilize industry-standard encryption
+          <br class="d-none d-md-block" /> protocols to ensure that your data remains confidential and
+          <br class="d-none d-md-block" /> protected during transmission.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 mt-4 mt-md-5">
+      <div class="bg-light-gray p-4 rounded-4 position-relative" style="background-image: url(assets/DotsBackground.svg); background-position: top; background-repeat: no-repeat;">
+        <div class="d-flex align-items-center gap-3 gap-md-4">
+          <img src="assets/Multi-Factor Authentication Logo.svg" alt="Multi-Factor Authentication" class="flex-shrink-0" style="width: 100px; height: 100px;" />
+          <h5 class="font-lexend fw-bold text-white mb-3 fw-normal fs-18">Multi-Factor Authentication</h5>
+        </div>
+        <p class="text-white-gray fs-14 fs-md-15 mt-3 mt-md-4 font-lexend ">
+          To enhance the security of your online banking experience, we
+          <br class="d-none d-md-block" /> employ multi-factor authentication. This additional layer of security
+          <br class="d-none d-md-block" /> requires you to provide multiple pieces of identification, such as a
+          <br class="d-none d-md-block" /> password and a one-time verification code, to access your account.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 mt-4 mt-md-5">
+      <div class="bg-light-gray p-4 rounded-4 position-relative" style="background-image: url(assets/DotsBackground.svg); background-position: top; background-repeat: no-repeat;">
+        <div class="d-flex align-items-center gap-3 gap-md-4">
+          <img src="assets/Fraud Monitoring Logo.svg" alt="Fraud Monitoring" class="flex-shrink-0" style="width: 100px; height: 100px;" />
+          <h5 class="font-lexend fw-bold text-white mb-3 fw-normal fs-18">Fraud Monitoring</h5>
+        </div>
+        <p class="text-white-gray fs-14 fs-md-15 mt-3 mt-md-4 font-lexend">
+          We have sophisticated fraud detection systems in place to monitor
+          <br class="d-none d-md-block" /> your accounts for any suspicious activities. Our dedicated team
+          <br class="d-none d-md-block" /> works around the clock to detect and prevent unauthorized
+          <br class="d-none d-md-block" /> transactions, providing you with peace of mind.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 mt-4 mt-md-5">
+      <div class="bg-light-gray p-4 rounded-4 position-relative" style="background-image: url(assets/DotsBackground.svg); background-position: top; background-repeat: no-repeat;">
+        <div class="d-flex align-items-center gap-3 gap-md-4">
+          <img src="assets/Secure Mobile Banking Logo.svg" alt="Secure Mobile Banking" class="flex-shrink-0" style="width: 100px; height: 100px;" />
+          <h5 class="font-lexend fw-bold text-white mb-3 fw-normal fs-18">Secure Mobile Banking</h5>
+        </div>
+        <p class="text-white-gray fs-14 fs-md-15 mt-3 mt-md-4 font-lexend">
+          Our mobile banking app is designed with the same level of security
+          <br class="d-none d-md-block" /> as our online banking platform. You can confidently access your
+          <br class="d-none d-md-block" /> accounts, make transactions, and manage your finances on the go,
+          <br class="d-none d-md-block" /> knowing that your information is protected.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Frequently Asked Questions -->
+<div class="container mt-5">
+  <div class="mt-5">
+    <h1 class="text-green font-lexend">Frequently <span class="text-white">Asked Questions</span></h1>
+    <p class="text-white-gray font-lexend mt-4">
+      Still you have any questions? Contact our Team via support@yourbank.com
+    </p>
+  </div> 
+
+  <div class="row mt-5 g-4 justify-content-between">
+    <div class="col-12 col-md-5 bg-light-gray rounded-4 px-4 px-md-5">
+      <h5 class="text-white mt-5 font-lexend">How do I open an account with YourBank?</h5>
+      <p class="text-white-gray fs-13 mt-4 font-lexend">
+        Opening an account with YourBank is easy. Simply visit our website and click on the "Open an Account" button. Follow the prompts, provide the required information, and complete the application process. If you have any questions or need assistance, our customer support team is available to help.
+      </p>
+    </div>
+    <div class="col-12 col-md-5 bg-light-gray rounded-4 px-4 px-md-5">
+      <h5 class="text-white mt-5 font-lexend">What documents do I need to provide to apply for a loan?</h5>
+      <p class="text-white-gray fs-13 mt-4 font-lexend">
+        The documents required for a loan application may vary depending on the type of loan you are applying for. Generally, you will need to provide identification documents (such as a passport or driver's license), proof of income (such as pay stubs or tax returns), and information about the collateral (if applicable). Our loan officers will guide you through the specific requirements during the application process.
+      </p>
+    </div>
+  </div>
+
+  <div class="row mt-5 g-4 justify-content-between">
+    <div class="col-12 col-md-5 bg-light-gray rounded-4 px-4 px-md-5 fade-out-text-bottom">
+      <h5 class="text-white mt-5 font-lexend">How can I access my accounts online?</h5>
+      <p class="text-white-gray fs-13 mt-4 font-lexend">
+        Accessing your accounts online is simple and secure. Visit our website and click on the "Login" button. Enter your username and password to access your accounts. If you haven't registered for online banking, click the "Enroll Now" button and follow the registration process. If you need assistance, our customer support team is available to guide you.
+      </p>
+    </div>
+    <div class="col-12 col-md-5 bg-light-gray rounded-4 px-4 px-md-5 fade-out-text-bottom">
+      <h5 class="text-white mt-5 font-lexend">Are my transactions and personal information secure?</h5>
+      <p class="text-white-gray fs-13 mt-4 font-lexend">
+        At YourBank, we prioritize the security of your transactions and personal information. We employ industry-leading encryption and multi-factor authentication to ensure that your data is protected. Additionally, we regularly update our security measures to stay ahead of emerging threats. You can bank with confidence knowing that we have robust security systems in place.
+      </p>
+    </div>
+  </div>
+
+  <div class="mt-5 d-flex justify-content-center">
+    <button class="bg-light-gray text-white font-lexend rounded-pill border-0 py-4 px-4 d-flex align-items-center gap-2">
+      Load All FAQ’s <img src="assets/downarrow.svg" alt="Down Arrow">
+    </button>
+  </div>
+</div>
+
+<!-- Footer Section -->
+<div class="bg-light-gray rounded-4 py-5 px-3 px-md-5 mt-5 text-center text-md-start">
+  <span class="d-flex justify-content-center justify-content-md mb-4">
+    <img src="assets/BankApp_Logo.svg" alt="Bank Logo" class="bank-logo" style="max-width: 150px; height: auto;">
+  </span>
+  <nav class="footer-nav">
+    <ul class="d-flex justify-content-center justify-content-md gap-3 list-unstyled flex-wrap mb-4">
+      <li class="text-white font-lexend">Home</li>
+      <li class="text-white font-lexend">Careers</li>
+      <li class="text-white font-lexend">About</li>
+      <li class="text-white font-lexend">Security</li>
+    </ul>
+  </nav>
+
+  <div class="contact-info d-flex justify-content-center justify-content-md gap-4 flex-wrap bg-dark-black rounded-4 py-3 px-3 px-md-4 text-white font-lexend mb-5" style="max-width: 900px; margin-left: auto; margin-right: auto;">
+    <p class="d-flex align-items-center m-0">
+      <img src="assets/letter.svg" alt="Letter Icon"> hello@skillbirdge.com
+    </p>
+    <p class="d-flex align-items-center m-0">
+      <img src="assets/call.svg" alt="Call Icon"> +91 91813 23 2309
+    </p>
+    <p class="d-flex align-items-center m-0">
+      <img src="assets/location.svg" alt="Location Icon"> Somewhere in the World
+    </p>
+  </div>
+</div>
+
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-center bg-light-gray rounded-pill px-3 px-md-5 py-3 mt-3 gap-3 gap-md-0">
+  <div class="social-icons d-flex justify-content-center justify-content-md-start gap-3">
+    <img src="assets/facebook.svg" alt="Facebook" class="">
+    <img src="assets/twitter.svg" alt="Twitter" class="">
+    <img src="assets/linkedin.svg" alt="LinkedIn" class="">
+  </div>
+
+  <p class="text-white-gray font-lexend m-0">YourBank All Rights Reserved</p>
+
+  <div class="text-white-gray font-lexend text-center text-md-end">
+    <p class="m-0">Privacy Policy │ Terms of Service</p>
+  </div>
+</div> 
+  </body>
+</html>

@@ -1,0 +1,215 @@
+:root {
+    --bg-gray: #191919;
+    --bg-green: #CAFF33;
+    --br-gray:  #262626;
+    --bg-light-gray: #1c1c1c;
+    --bg-solid-gray: #262626;
+    --text-green: #CAFF33;
+    --bg-card-gray: #1f1f1f;
+    --bg-solid-light-gray: #1a1a1a;
+    --text-white-gray: #B3B3B3;
+    --bg-dark-green: #1a2916;
+    --bg-blue-black: #1C1C1C;
+    --br-light: #262626;
+    --bg-dark-black: #1A1A1A;
+
+}
+
+body {
+    background-color: var(--bg-gray) !important;
+}
+
+/* Borders*/
+.border {
+    border: 1px solid var(--br-gray);
+}
+.border {
+    border: 1px solid var(--br-light);
+}    
+.br-16{
+    border-radius: 16px;
+}
+.br-10{
+    border-radius: 10px;
+}
+
+.gradient-border {
+    width: 400px;
+    height: 624px;
+    padding: 50px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    position: relative;
+    box-sizing: border-box;
+    margin-left: 100px;
+}
+.gradient-border:before {
+    content: '';
+    position: absolute;
+    top: -0.87px;
+    left: -0.87px;
+    right: -0.87px;
+    bottom: -0.87px;
+    border-radius: 10.87px;
+    background: linear-gradient(214.24deg, rgba(202,255,52,0.2) 0%, rgba(202,255,51,0) 11.24%);
+    z-index: -1;
+}
+
+/*  BG Color */
+.bg-light-gray {
+    background-color: var(--bg-light-gray);
+}
+
+.bg-green {
+    background-color: var(--bg-green);
+}
+.bg-solid-gray {
+    background-color: var(--bg-solid-gray);
+}
+.bg-card-gray {
+    background-color: var(--bg-card-gray);
+}
+.bg-dark-green {
+    background-color: var(--bg-dark-green);
+}
+.bg-blue-black {
+    background-color: var(--bg-blue-black);
+}
+.bg-dark-black {
+    background-color: var(--bg-dark-black);
+}
+/* Text Color */
+
+.text-green {
+    color: var(--text-green);
+}
+.text-white-gray {
+    color: var(--text-white-gray);
+}
+
+/* Font Family */
+
+.fs-48{
+    font-size: 48px;
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-16{
+    font-size: 16px;
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-13{
+    font-size: 13px;
+}
+.fs-15{
+    font-size: 15px;
+}
+.fs-40{
+    font-size: 40px;
+}
+
+.font-lexend {
+    font-family: 'Lexend', sans-serif;
+}
+.fw-400 {
+    font-weight: 400;
+}
+.fw-300{
+    font-weight: 300;
+}
+
+/* Widths */
+
+.w-375 {
+    width: 375px;
+}
+.w-75{
+    width: 75px;
+}
+.w-50{
+    width: 50px;
+}
+.w-417{
+    width: 417px;
+}
+.w-250{
+    width: 250px;
+}
+.w-420{
+    width: 420px;
+}
+.w-425{
+    width: 425px;
+}
+.w-25{
+    width: 25;
+}
+.w-700{
+    width: 700px;
+}
+.w-800{
+    width: 800px;
+}
+.w-150{
+    width: 200px;
+}
+
+/* Animation for page load */
+
+body {
+  opacity: 0;
+  filter: blur(10px);
+  animation: blurIn 0.7s ease-out forwards;
+}
+
+@keyframes blurIn {
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+
+/* Login Button */
+.btn-bigL {
+    padding: 18px 115px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+.btn-bigS {
+    padding: 18px 200px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+.btn-big1 {
+    padding: 15px 100px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+
+ /* Fade Out Effect */
+
+ 
+.fade-out-text-left {
+  mask-image: linear-gradient(to left, black 60%, transparent);
+}
+
+.fade-out-text-right {
+  mask-image: linear-gradient(to right, black 60%, transparent);
+}
+
+.fade-out-text-bottom {
+  mask-image: linear-gradient(to bottom, black 60%, transparent);
+}
+
+
+
+
+
+

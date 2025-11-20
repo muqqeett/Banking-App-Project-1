@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banking App</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Lexend"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg rounded-pill br-gray mt-3 container px-4 py-3 bg-light-gray">
+  <a class="navbar-brand" href="#">
+    <img src="assets/BankApp_Logo.svg" alt="Bank Logo" class="bank-logo" style="height:40px;">
+  </a>
+
+  <!-- Hamburger toggle button -->
+  <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon bg-white rounded-2"></span>
+  </button>
+
+  <!-- Collapsible menu -->
+  <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend bg-solid-gray rounded-pill px-3" href="home.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend" href="careers.html">Careers</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend" href="about.html">About</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white font-lexend" href="security.html">Security</a>
+      </li>
+    </ul>
+
+    <div class="d-flex gap-3 align-items-center">
+      <a href="signup.html" class="text-white font-lexend text-decoration-none">Sign Up</a>
+      <a href="login.html" class="bg-green rounded-pill text-black py-2 px-3 font-lexend text-decoration-none">Login</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Sign Up Section -->
+<div class="container mt-5">
+  <div
+    class="row justify-content-center"
+    style="background-image: url(assets/AbstractDesignLogin.svg); background-position: top right; background-repeat: no-repeat;"
+  >
+    <div class="col-12 col-md-10 col-lg-10 rounded-4" style="background-image: url(assets/login\ background.png);">
+      <div
+        class="mt-5 rounded-4 p-4 p-md-5"
+      >
+        <h1 class="text-center mb-4 font-lexend text-green">Sign Up</h1>
+        <p class="text-white-gray font-lexend fw-lighter text-center ">
+          Join our community today! Create an account to unlock exclusive
+          features and personalized experiences.
+        </p>
+        <form>
+          <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-5">
+            <input
+              type="text"
+              class="bg-solid-gray rounded-pill border-0 font-lexend btn-big1 flex-fill"
+              id="FirstName"
+              placeholder="Enter First Name"
+              required
+            />
+            <input
+              type="text"
+              class="bg-solid-gray rounded-pill border-0 font-lexend btn-big1 flex-fill"
+              id="LastName"
+              placeholder="Enter Last Name"
+              required
+            />
+          </div>
+          <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+            <input
+              type="email"
+              class="bg-solid-gray rounded-pill border-0 font-lexend btn-big1 flex-fill"
+              id="email"
+              placeholder="Enter your Email"
+              required
+            />
+            <input
+              type="password"
+              class="bg-solid-gray rounded-pill border-0 font-lexend btn-big1 flex-fill"
+              id="password"
+              placeholder="Enter your Password"
+              required
+            />
+          </div>
+          <div>
+            <a href="#" class="text-white font-lexend d-block text-center mt-4"
+              >Forgot Password?</a
+            >
+          </div>
+          <div class="d-flex justify-content-center mt-4">
+            <button
+              type="submit"
+              class="bg-green text-black rounded-pill border-0 font-lexend btn-big1"
+            >
+              Sign Up
+            </button>
+          </div>
+          <div class="d-flex justify-content-center mt-3">
+            <button class="border-0 bg-solid-gray text-white font-lexend rounded-pill btn-big1">
+              <a href="login.html" class="text-white text-decoration-none">Login</a>
+            </button>
+          </div>
+          <div
+            class="d-flex align-items-center text-center my-4"
+          >
+            <div class="flex-grow-1 border-top border-secondary"></div>
+            <span class="text-white-gray font-lexend px-3">Or Continue with</span>
+            <div class="flex-grow-1 border-top border-secondary"></div>
+          </div>
+          <div class="d-flex justify-content-center gap-4">
+            <img src="assets/Google Logo.svg" alt="Google Logo" style="height: 90px; width: auto;" />
+            <img src="assets/Facebook Logo.svg" alt="Facebook Logo" style="height: 90px; width: auto;" />
+            <img src="assets/Apple Logo.svg" alt="Apple Logo" style="height: 90px; width: auto;" />
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Testimonials Section -->
+<div class="container gap-5 mt-5 d-flex flex-column flex-md-row justify-content-between align-items-center">
+  <div class="mb-4 mb-md-0">
+    <h1 class="text-white font-lexend">Our <span class="text-green font-lexend">Testimonials</span></h1>
+    <p class="text-white-gray font-lexend mt-4">
+      Discover how YourBank has transformed lives with innovative digital solutions and personalized customer
+      <br class="d-none d-md-block" />
+      service. See why our clients trust us for a secure and prosperous financial journey
+    </p>
+  </div>
+  <div class="br-gray rounded-pill py-3 px-4 bg-light-gray d-flex align-items-center gap-3">
+    <button class="border-0 bg-green rounded-pill text-gray py-2 px-3 font-lexend">For Individuals</button>
+    <button class="border-0 bg-transparent text-white font-lexend">For Businesses</button>
+  </div>
+</div>
+
+<!-- Quotes -->
+<div class="container mt-5">
+  <div class="row mt-5">
+    <div class="col-12 col-md-6 col-lg-4 mb-4 fade-out-text-left">
+      <span class="d-flex justify-content-center">
+        <img src="assets/doublequotes.svg" alt="Double Quotes" />
+      </span>
+      <p class="text-white-gray font-lexend fs-13 mt-4">
+        YourBank has been my trusted financial partner for years. Their personalized service and innovative digital banking solutions have made managing my finances a breeze.
+      </p>
+      <p class="font-lexend text-green fs-20 d-flex justify-content-center mt-3">Sara T</p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+      <span class="d-flex justify-content-center">
+        <img src="assets/doublequotes.svg" alt="Double Quotes" />
+      </span>
+      <p class="text-white-gray font-lexend fs-13 mt-4">
+        I recently started my own business, and YourBank has been instrumental in helping me set up my business accounts and secure the financing I needed. Their expert guidance and tailored solutions have been invaluable.
+      </p>
+      <p class="font-lexend text-green fs-20 d-flex justify-content-center mt-3">John D</p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 mb-4 fade-out-text-right">
+      <span class="d-flex justify-content-center">
+        <img src="assets/doublequotes.svg" alt="Double Quotes" />
+      </span>
+      <p class="text-white-gray font-lexend fs-13 mt-4">
+        I love the convenience of YourBank's mobile banking app. It allows me to stay on top of my finances and make transactions on the go. The app is user friendly and secure, giving me peace of mind.
+      </p>
+      <p class="font-lexend text-green fs-20 d-flex justify-content-center mt-3">Emily G</p>
+    </div>
+  </div>
+</div>
+
+<!-- Footer Section -->
+<div class="bg-light-gray rounded-4 py-5 px-3 px-md-5 mt-5 text-center text-md-start">
+  <span class="d-flex justify-content-center justify-content-md mb-4">
+    <img src="assets/BankApp_Logo.svg" alt="Bank Logo" class="bank-logo" style="max-width: 150px; height: auto;">
+  </span>
+  <nav class="footer-nav">
+    <ul class="d-flex justify-content-center justify-content-md gap-3 list-unstyled flex-wrap mb-4">
+      <li class="text-white font-lexend">Home</li>
+      <li class="text-white font-lexend">Careers</li>
+      <li class="text-white font-lexend">About</li>
+      <li class="text-white font-lexend">Security</li>
+    </ul>
+  </nav>
+
+  <div class="contact-info d-flex justify-content-center justify-content-md gap-4 flex-wrap bg-dark-black rounded-4 py-3 px-3 px-md-4 text-white font-lexend mb-5" style="max-width: 900px; margin-left: auto; margin-right: auto;">
+    <p class="d-flex align-items-center m-0">
+      <img src="assets/letter.svg" alt="Letter Icon"> hello@skillbirdge.com
+    </p>
+    <p class="d-flex align-items-center m-0">
+      <img src="assets/call.svg" alt="Call Icon"> +91 91813 23 2309
+    </p>
+    <p class="d-flex align-items-center m-0">
+      <img src="assets/location.svg" alt="Location Icon"> Somewhere in the World
+    </p>
+  </div>
+</div>
+
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-center bg-light-gray rounded-pill px-3 px-md-5 py-3 mt-3 gap-3 gap-md-0">
+  <div class="social-icons d-flex justify-content-center justify-content-md-start gap-3">
+    <img src="assets/facebook.svg" alt="Facebook" class="">
+    <img src="assets/twitter.svg" alt="Twitter" class="">
+    <img src="assets/linkedin.svg" alt="LinkedIn" class="">
+  </div>
+
+  <p class="text-white-gray font-lexend m-0">YourBank All Rights Reserved</p>
+
+  <div class="text-white-gray font-lexend text-center text-md-end">
+    <p class="m-0">Privacy Policy │ Terms of Service</p>
+  </div>
+</div>
+  </body>
+</html>
